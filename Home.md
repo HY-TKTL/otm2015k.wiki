@@ -19,15 +19,15 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 ## Aiheet
 
-| aihe | monisteen sivut |
-|------|-----------------|
-| Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
-| Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
-| Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
-| Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72 |
-| Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development   |	73-99 			   |
-| Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
-| Sala-aihe, hieman kertausta  | |
+| viikko | aihe | monisteen sivut |
+|-----|------|-----------------|
+|  1 | Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
+|  2  | Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
+|  3 | Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
+|  4 | Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72 |
+|  5 | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development   |	73-99 			   |
+|  6  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+|  7  | Sala-aihe, hieman kertausta  | |
 
 
 ## Laskarit
