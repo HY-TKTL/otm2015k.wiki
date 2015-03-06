@@ -17,7 +17,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 
 Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
 
-## Luennot
+## Aiheet
 
 | aihe | monisteen sivut |
 |------|-----------------|
