@@ -1,4 +1,4 @@
-# Ohjelmistotekniikan menetelmät, syksy 2014
+# Ohjelmistotekniikan menetelmät, kevät 2015
 
 ## Tärkeät linkit
 
@@ -9,15 +9,11 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 * [Laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
-* Ensimmäinen luento: ti 28.10 klo 14-17 luokassa A111
+* Ensimmäinen luento: ti 09.03 klo 16-17 luokassa B222
 * Kurssin IRC-kanava: #otm @ IRCnet
 
 ## Ohjaajat
-* Arto Vihavainen
-* Joni Salmi (josalmi [at] cs helsinki fi)
 * Lassi Vapaakallio
-* Leo Leppänen
-* Mikko Kumara
 
 Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
 
@@ -42,12 +38,8 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| Ke 09:30-12 | B221   | Arto Vihavainen    |
-| Ke 14-17 | B221   | Mikko Kumara       |
-| To 09:30-12 | B221   | Lassi Vapaakallio  |
-| To 14-17 | B221   | Joni Salmi         |
-| Pe 09:30-12 | B221   | Leo Leppänen       |
-| Pe 09:30-12 | BK107  | Joni Salmi         |
+| To 10-12 | Linkki   | Lassi Vapaakallio  |
+| Pe 10-12 | Linkki   | Lassi Vapaakallio  |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
