@@ -29,7 +29,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 5
 
 * Tehtävät:
-   - [Paperille tehtävät](viikon-5-kotitehtävät) 
+   - [Paperille tehtävät](viikon-5-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-5-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 6
