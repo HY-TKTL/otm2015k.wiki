@@ -181,3 +181,5 @@ public class Main {
     }
 }
 ```
+
+Palauta tehtävät paperilla Linkki-luokan C221 edessä olevaan laatikkoon. 
