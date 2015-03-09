@@ -35,7 +35,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 
 Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle jokaisen viikon sunnuntaihin 23:55 mennessä. Suunnittelu- ja ohjelmointitehtäviä saa tehdä ryhmissä, ilmoittakaa siis palautussähköpostissa ketkä olivat ryhmässä mukana. Ryhmien maksimikoko suunnittelutehtävissä on 5. Ohjelmointitehtävissä 2. 
 
-Kyselytunneille saa tulla kyselemään epäselvistä asioista tai jopa tekemään viikon tehtäviä jos mahtuu.
+Kyselytunneille saa tulla kyselemään epäselvistä asioista tai jopa tekemään viikon tehtäviä.
 
 Kyselyajat:
 
