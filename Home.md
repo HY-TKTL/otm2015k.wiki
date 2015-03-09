@@ -32,10 +32,13 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 ## Laskarit/Kyselytunnit
 
-Itseopiskelukurssilla tehtävät palautetaan paperilla Linkki-luokkaan ohjausaikoina. Ensimmäisellä sivulle tehdään tehtäväharava, jossa näkyy mitä tehtäviä olet tehnyt. Linkkiin saa myös tulla kyselemään tehtävistä ja jopa tekemään niitä jos mahtuu.
+Itseopiskelukurssilla tehtävät palautetaan paperilla Linkki-luokan edessä olevaan laatikkoon. Ensimmäisellä sivulle tehdään tehtäväharava, jossa näkyy mitkä viikon tehtävistä olet tehnyt. Linkkiin saa myös tulla kyselemään tehtävistä ja jopa tekemään niitä jos mahtuu.
 
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle. Kyselyajat:
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. 
 
+Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle. Suunnittelu- ja ohjelmointitehtäviä saa tehdä ryhmissä, ilmoittakaa sähköpostissa ketkä olivat ryhmässä mukana. Ryhmien maksimikoko suunnittelutehtävissä on 5. Ohjelmointitehtävissä 2. 
+
+Kyselyajat:
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
 | To 10-12 | Linkki (C221)   | Lassi Vapaakallio  |
