@@ -31,12 +31,9 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 
 ## Laskarit/Kyselytunnit
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 paperille tehtävää tehtävää. Paperille tehtävät tehtävät palautetaan Linkki-luokan edessä olevaan laatikkoon aina jokaisen viikon perjantaihin klo 16 mennessä. Ensimmäiselle sivulle tehdään tehtäväharava, jossa näkyy mitkä viikon tehtävistä on tehty.
 
-Itseopiskelukurssilla tehtävät palautetaan paperilla Linkki-luokan edessä olevaan laatikkoon. Ensimmäisellä sivulle tehdään tehtäväharava, jossa näkyy mitkä viikon tehtävistä olet tehnyt. Linkkiin saa myös tulla kyselemään tehtävistä ja jopa tekemään niitä jos mahtuu.
-
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. 
-
-Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle. Suunnittelu- ja ohjelmointitehtäviä saa tehdä ryhmissä, ilmoittakaa sähköpostissa ketkä olivat ryhmässä mukana. Ryhmien maksimikoko suunnittelutehtävissä on 5. Ohjelmointitehtävissä 2. 
+Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle jokaisen viikon sunnuntaihin 23:55 mennessä. Suunnittelu- ja ohjelmointitehtäviä saa tehdä ryhmissä, ilmoittakaa siis palautussähköpostissa ketkä olivat ryhmässä mukana. Ryhmien maksimikoko suunnittelutehtävissä on 5. Ohjelmointitehtävissä 2. 
 
 Kyselyajat:
 
@@ -63,7 +60,7 @@ Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 
 Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt kolmeen viimeiseen kotitehtävät. Kotitehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä paikanpäällä tehtävistä tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
 
-Kurssikoe alustavasti Ke 17.12. kello 17.00 saleissa A111 ja B123. Tarkista kokeen aika, paikka ja sijainti kurssisivulta viimeistään paria päivää ennen koetta.
+Kurssikoe alustavasti Pe 8.5. klo 16:00. Tarkista kokeen aika, paikka ja sijainti kurssisivulta viimeistään paria päivää ennen koetta.
 
 ## Kirjallisuus ja materiaali
 
