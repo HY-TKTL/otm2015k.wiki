@@ -182,4 +182,4 @@ public class Main {
 }
 ```
 
-Palauta tehtävät paperilla Linkki-luokan C221 edessä olevaan laatikkoon. 
+Palauta tehtävät paperilla yläapajan B221 edessä olevaan laatikkoon. 
