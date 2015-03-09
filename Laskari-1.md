@@ -1,6 +1,6 @@
-Ennen laskareita tee [etukäteen tehtävät tehtävät](Viikon-1-kotitehtävät).
+Tee myös paperille [etukäteen tehtävät tehtävät](Viikon-1-kotitehtävät).
 
-Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
+Allaolevat tehtävät tehdään isenäisesti esimmäisellä viikolla sunnuntaihin 15.3. 23:55 mennessä. Tehtävien tekemisestä saa yhden kurssipisteen. Lähetä Laskurin ja Lukutilaston testikoodi sähköpostilla ohjaajalle. Nämä tehtävät saa tehdä parikoodauksena, muistakaa sähköpostissa mainita molempien nimet.
 
 ## 1 
 
@@ -168,3 +168,5 @@ public void testi() {
 }
 ```
 Kolmantena parametrina ```assertEquals```-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
+
+Hyvää työtä, lähetä testikoodit ohjaajalle vapaavalintaisessa muodossa!
