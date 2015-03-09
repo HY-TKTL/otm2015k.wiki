@@ -35,8 +35,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 6
 
 * Tehtävät:
-   - [Paperille tehtävät](Viikon-6-kotitehtävät) 
-   - [Sähköpostilla palautettavat tehtävät](Viikon-6-laskareissa-tehtävä-tehtävä)
+   - [Paperille tehtävät](Viikon-6-kotitehtävät) 
+   - [Sähköpostilla palautettavat tehtävät](Viikon-6-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 7
 
