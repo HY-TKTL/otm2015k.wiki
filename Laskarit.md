@@ -41,5 +41,5 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 7
 
 * Tehtävät:
-   - [Paperille tehtävät](Viikon-7-kotitehtävät) 
+   - [Paperille tehtävät](Viikon-7-kotitehtävät) 
    - Jotain muuta yllättävää, ehkä ei mitään.
