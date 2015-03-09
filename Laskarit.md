@@ -11,7 +11,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 2
 
 * Tehtävät:
-    - [Etukäteen tehtävät](Viikon-2-kotiteht%C3%A4v%C3%A4t)  
+    - [Etukäteen tehtävät](Viikon-2-kotitehtävät)  
     - [Paikanpäällä tehtävät](Viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 3
