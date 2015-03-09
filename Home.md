@@ -31,7 +31,7 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 
 ## Laskarit/Kyselytunnit
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 paperille tehtävää tehtävää. Paperille tehtävät tehtävät palautetaan Linkki-luokan edessä olevaan laatikkoon aina jokaisen viikon perjantaihin klo 16 mennessä. Ensimmäiselle sivulle tehdään tehtäväharava, jossa näkyy mitkä viikon tehtävistä on tehty.
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 paperille tehtävää tehtävää. Paperille tehtävät tehtävät palautetaan B221-salin edessä olevaan laatikkoon aina jokaisen viikon perjantaihin klo 16 mennessä. Ensimmäiselle sivulle tehdään tehtäväharava, jossa näkyy mitkä viikon tehtävistä on tehty.
 
 Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle jokaisen viikon sunnuntaihin 23:55 mennessä. Suunnittelu- ja ohjelmointitehtäviä saa tehdä ryhmissä, ilmoittakaa siis palautussähköpostissa ketkä olivat ryhmässä mukana. Ryhmien maksimikoko suunnittelutehtävissä on 5. Ohjelmointitehtävissä 2. 
 
@@ -41,8 +41,8 @@ Kyselyajat:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| Ke 10-12 | Linkki (C221)   | Lassi Vapaakallio  |
-| Pe 10-12 | Linkki (C221)  | Lassi Vapaakallio  |
+| To 10-12 | B221   | Lassi Vapaakallio  |
+| Pe 10-12 | B221  | Lassi Vapaakallio  |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
