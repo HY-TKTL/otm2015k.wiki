@@ -30,16 +30,16 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 |  7  | Sala-aihe, hieman kertausta  | |
 
 
-## Laskarit
+## Laskarit/Kyselytunnit
 
-Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteena on kuitenkin se, että osallistutaan yhteen laskaritilaisuuteen joka viikko ja ollaan paikalla laskaritilaisuuden alusta loppuun.
+Itseopiskelukurssilla tehtävät palautetaan paperilla Linkki-luokkaan ohjausaikoina. Ensimmäisellä sivulle tehdään tehtäväharava, jossa näkyy mitä tehtäviä olet tehnyt. Linkkiin saa myös tulla kyselemään tehtävistä ja jopa tekemään niitä jos mahtuu.
 
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 etukäteen tehtävää tehtävää sekä joitain paikanpäällä tehtäviä tehtäviä. Ryhmät:
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla. joitain paikanpäällä tehtäviä tehtäviä. Ryhmät:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| To 10-12 | Linkki   | Lassi Vapaakallio  |
-| Pe 10-12 | Linkki   | Lassi Vapaakallio  |
+| To 10-12 | Linkki (C221)   | Lassi Vapaakallio  |
+| Pe 10-12 | Linkki (C221)  | Lassi Vapaakallio  |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
 
