@@ -34,7 +34,7 @@ Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.
 
 Itseopiskelukurssilla tehtävät palautetaan paperilla Linkki-luokkaan ohjausaikoina. Ensimmäisellä sivulle tehdään tehtäväharava, jossa näkyy mitä tehtäviä olet tehnyt. Linkkiin saa myös tulla kyselemään tehtävistä ja jopa tekemään niitä jos mahtuu.
 
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla. joitain paikanpäällä tehtäviä tehtäviä. Ryhmät:
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 5-6 paperille tehtävää tehtävää. Sen lisäksi viikoilla on suunnittelu- ja ohjelmointitehtäviä, jotka palautetaan sähköpostilla ohjaajalle. Kyselyajat:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
