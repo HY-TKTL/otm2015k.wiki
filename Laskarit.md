@@ -11,32 +11,32 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 ## Laskari 2
 
 * Tehtävät:
-    - [Etukäteen tehtävät](viikon-2-kotiteht%C3%A4v%C3%A4t)  
-    - [Paikanpäällä tehtävät](viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+    - [Etukäteen tehtävät](Viikon-2-kotiteht%C3%A4v%C3%A4t)  
+    - [Paikanpäällä tehtävät](Viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 3
 
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-3-kotiteht%C3%A4v%C3%A4t) 
-   - [Paikanpäällä tehtävät](viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+   - [Paikanpäällä tehtävät](Viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 4
 
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-4-kotiteht%C3%A4v%C3%A4t) 
-   - [Paikanpäällä tehtävät](viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+   - [Paikanpäällä tehtävät](Viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 5
 
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-5-kotiteht%C3%A4v%C3%A4t) 
-   - [Paikanpäällä tehtävät](viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+   - [Paikanpäällä tehtävät](Viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 6
 
 * Tehtävät:
    - [Etukäteen tehtävät](Viikon-6-kotiteht%C3%A4v%C3%A4t) 
-   - [Paikanpäällä tehtävät](viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
+   - [Paikanpäällä tehtävät](Viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4)
 
 ## Laskari 7
 
