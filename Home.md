@@ -41,7 +41,7 @@ Kyselyajat:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| To 10-12 | Linkki (C221)   | Lassi Vapaakallio  |
+| Ke 10-12 | Linkki (C221)   | Lassi Vapaakallio  |
 | Pe 10-12 | Linkki (C221)  | Lassi Vapaakallio  |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
