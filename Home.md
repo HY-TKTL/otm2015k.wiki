@@ -60,7 +60,7 @@ Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 40% tehtävistä 2p    
 * 25% tehtävistä 1p
 
-Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt kolmeen viimeiseen kotitehtävät. Kotitehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä paikanpäällä tehtävistä tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
+Esimerkki: Malli Matikainen palauttaa neljät tehtävät sähköpostilla ja kolmet paperilla. Paperilla palautetuista tehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä sähköpostilla palautetuista tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
 
 Kurssikoe alustavasti Pe 8.5. klo 16:00. Tarkista kokeen aika, paikka ja sijainti kurssisivulta viimeistään paria päivää ennen koetta.
 
