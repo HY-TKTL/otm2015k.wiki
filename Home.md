@@ -50,7 +50,7 @@ Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki
 
 Kurssin kokonaispistemäärä on 36. Pisteistä 24 tulee kokeesta ja 12 laskareista. Läpipääsyyn vaaditaan 18 pistettä, vähintään puolet kokeen pistemäärästä ja vähintään puolet laskareista jaossa olevista pisteistä. Arvosanan 5 saa 32:lla pisteellä.
 
-Laskareiden jaossa olevasta 12:sta pisteestä puolet tulee etukäteen tehtävien tehtävien ja puolet paikanpäällä tehtävien tehtävien perusteella. Etukäteen tehtävät käsitellään laskareissa. Laskaripisteiden saaminen siis edellyttää laskareissa paikanpäällä käymistä.
+Laskareiden jaossa olevasta 12:sta pisteestä puolet tulee paperilla palautettavien ja puolet sähköpostilla palautettavien tehtävien perusteella.
 
 Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 90% tehtävistä 6p  
