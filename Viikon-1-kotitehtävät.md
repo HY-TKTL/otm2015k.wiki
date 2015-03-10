@@ -182,4 +182,4 @@ public class Main {
 }
 ```
 
-Palauta tehtävät paperilla yläapajan B221 edessä olevaan laatikkoon. 
+Palauta tehtävät paperilla yläapajan B221 edessä olevaan laatikkoon pe 13.3. klo 16:00 mennessä. Kirjoita ensimmäiselle sivulle opiskelijanumerosi ja tehtäväharava.
