@@ -1,8 +1,10 @@
 Tee myös paperille [etukäteen tehtävät tehtävät](Viikon-1-kotitehtävät).
 
-Allaolevat tehtävät tehdään isenäisesti esimmäisellä viikolla sunnuntaihin 15.3. 23:55 mennessä. Tehtävien tekemisestä saa yhden kurssipisteen. Lähetä Laskurin ja Lukutilaston testikoodi sähköpostilla ohjaajalle. Nämä tehtävät saa tehdä parikoodauksena, muistakaa sähköpostissa mainita molempien nimet.
+Allaolevat tehtävät tehdään isenäisesti esimmäisellä viikolla sunnuntaihin 15.3. 23:55 mennessä. Tehtävien tekemisestä saa yhden kurssipisteen.
 
-Tehtävät voi myös tehdä ja palauttaa kyselutunneilla to ja pe 10-12.
+Tehtävät voi tehdä ja palauttaa kyselutunneilla to ja pe 10-12. 
+
+Voit myös palauttaa tehtävän lähettämällä Laskurin ja Lukutilaston testikoodit ohjaajalle sähköpostilla. Nämä tehtävät saa tehdä myös parikoodauksena, muistakaa palautussähköpostissa mainita molempien opiskelijanumerot.
 
 ## 1 
 
