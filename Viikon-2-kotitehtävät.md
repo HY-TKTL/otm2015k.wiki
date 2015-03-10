@@ -1,4 +1,4 @@
-Tässä olevat tehtävät palautetaan yläpajan B221 edessä olevaan laatikkoon viimeistään perjantaina 13.3. klo 16 mennessä. Sen lisäksi tällä viikolla tehdään [täällä](Viikon-2-laskareissa-tehtävä-tehtävä) oleva tehtävä ja palautetaan se sähköpostilla sunnuntaihin mennessä.
+Tässä olevat tehtävät palautetaan yläpajan B221 edessä olevaan laatikkoon viimeistään perjantaina 13.3. klo 16 mennessä. Sen lisäksi tällä viikolla tehdään [täällä](Viikon-2-laskareissa-tehtävä-tehtävä) oleva tehtävä ja palautetaan se kyselytunnilla tai sähköpostilla sunnuntaihin 23:55 mennessä.
 
 Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](../raw/master/luennot/luento1.pdf?raw=true) 34-67 asiaa. Tehtävät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
 [kalvot 13-33 ja 44-48](../raw/master/luennot/luento2.pdf?raw=true)
