@@ -12,7 +12,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * Tehtävät:
     - [Paperille tehtävät](Viikon-2-kotitehtävät)  
-    - [Sähköpostilla palautettavat tehtävät](Viikon-2-laskareissa-tehtävät-tehtävät)
+    - [Sähköpostilla palautettavat tehtävät](Viikon-2-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 3
 
