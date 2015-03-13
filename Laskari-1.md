@@ -1,6 +1,6 @@
 Tee myös [paperille tehtävät tehtävät](Viikon-1-kotitehtävät).
 
-Allaolevat tehtävät tehdään itsenäisesti esimmäisellä viikolla sunnuntaihin 15.3. 23:55 mennessä. Tehtävien tekemisestä saa yhden kurssipisteen.
+Allaolevat tehtävät tehdään itsenäisesti tai parikoodauksena ensimmäisellä viikolla sunnuntaihin 15.3. 23:55 mennessä. Tehtävien tekemisestä saa yhden kurssipisteen.
 
 Tehtävät voi tehdä ja palauttaa kyselutunneilla to ja pe 10-12. 
 
