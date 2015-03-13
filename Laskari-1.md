@@ -173,4 +173,4 @@ public void testi() {
 ```
 Kolmantena parametrina ```assertEquals```-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
 
-Hyvää työtä, lähetä testikoodit ohjaajalle (Lassi Vapaakallio, sähköposti muotoa etunimi.sukunimi@cs.helsinki.fi) vapaavalintaisessa muodossa!
+Hyvää työtä! Lähetä testikoodit ohjaajalle (Lassi Vapaakallio, sähköposti muotoa etunimi.sukunimi@cs.helsinki.fi) vapaavalintaisessa muodossa!
