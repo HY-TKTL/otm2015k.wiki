@@ -15,7 +15,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 ## Ohjaajat
 * Lassi Vapaakallio (nimi.sukunimi@cs.helsinki.fi)
 
-Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
+Sähköpostit ja muut yhteystiedot löydät myös laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
 
 ## Aiheet
 
