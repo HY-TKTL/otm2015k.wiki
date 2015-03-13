@@ -13,7 +13,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 * Kurssin IRC-kanava: #otm @ IRCnet
 
 ## Ohjaajat
-* Lassi Vapaakallio
+* Lassi Vapaakallio (nimi.sukunimi@cs.helsinki.fi)
 
 Sähköpostit ja muut yhteystiedot löydät laitoksen [Henkilöstö](http://www.cs.helsinki.fi/henkilosto)-sivun kautta.
 
