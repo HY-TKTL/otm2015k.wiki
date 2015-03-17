@@ -1,4 +1,4 @@
-**Tehtävän saa tehdä ja suositellaan tehtävän 3-5 hengen ryhmissä.**
+**Tehtävän saa tehdä ja suositellaan tehtävän 3-5 hengen ryhmissä. Ryhmiä kasaillaan myös kyselytunneilla to ja pe 10-12.**
 
 Oluen verkkomyynti sallitaan Suomessa vuodesta 2015 alkaen. Kumpula Biershopin toimitusjohtaja Matti Luukkainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Matin visio sovelluksesta on seuraava:
 
