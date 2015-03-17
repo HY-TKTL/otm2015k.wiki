@@ -7,7 +7,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Sähköpostilla palautettavat tehtävät](laskari-1)
 * [JUnit-ohje](Ohje-JUnit%3Ain-k%C3%A4ytt%C3%B6%C3%B6n)
 * [Debuggeriohje](Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
-* **[Huomioita ensimmäisestä viikosta]** (Huomioita ensimmäisestä viikosta)
+* **[Huomioita ensimmäisestä viikosta] (Huomioita ensimmäisestä viikosta)**
 
 ## Laskari 2
 
