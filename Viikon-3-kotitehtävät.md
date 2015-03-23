@@ -1,6 +1,4 @@
-Viikon 3 laskarit pidetään salissa B221.
-
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävä
+Tässä olevat tehtävät palautetaan paperilla luokan B221 edessä olevaan laatikkoon perjantaihin 27.3. klo 16:00 mennessä. Kyselytunneilla voi tehdä ryhmissä [täällä](viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4) oleva tehtävän. Sen voi myös palauttaa sähköpostilla sunnuntaihin 29.3. klo 23:55 mennessä.
 
 Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../raw/master/luennot/luento2.pdf?raw=true) kalvoihin sekä [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli [luennon 3](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 34-54.
 
