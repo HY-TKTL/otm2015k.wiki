@@ -2,8 +2,6 @@
 
 [Mallivastaukset](Viikon 2 mallit)
 
-Oliokaavioihin merkataan vain pysyvät yhteydet. Ei katkoviivoja <<create>>:lle tai <<use>>:lle. Jos johonkin olioon ei mene pysyviä viivoja, se jää "orvoksi".
-
 Käyttötapauksia ei voi liittää suoraan toisiinsa, paitsi includella ja perinnällä, mutta niitäkään ei kannata liikakäyttää, sillä kaavioista tulee helposti epäselvä. Käyttötapauksen kulussa voi myös mainita jos jokin käyttötapaus täytyy suorittaa esiehtona tai osana käyttötapausta.
 
 Käyttötapaukset ovat asioita jotka tapahtuvat itse tekemässämme järjestelmässä ja jossa joku tekee jotain. Ulkoisten järjestelmien sisäinen toiminta tai passiivinen päivitys omassa järjestelmässäsämme eivät ole kovin hyviä käyttötapauksia.
@@ -14,9 +12,11 @@ Lastiruuma + Matkalaukku-tehtävässä on jännä ero oikean maailman ja koodima
 
 Luokkakaavioissa tärkeintä on luokkien väliset yhteydet. Muuttujat ja metodit merkataan jos niitä halutaan korostaa. Monella on jäänyt nimenomaan yhteysviivat merkkaamatta. Ei kuitenkaan hätää, luokkakaavioita päästään vielä piirtämään hyvät määrät.
 
-Laitehallinnossa ei ole luomisriippuvuutta (mustaa salmiakkia) lukijoihin ja lataajiin. Lukijoita ja lataajia voi lisäillä ja poistaa vapaasti laitehallinnosta. Niitä kaikkia ei luoda laitehallinnon yhteydessä, eivätkä ne kaikki tuhoudu kun laitehallinto tuhotaan. Esimerkkinä tapauksesta jossa on musta salmiakki eli luomisriippuvuus on Kello/YlhäältäRajoitettuLaskuri- tehtävä. Laskurit luodaan kun kello luodaan, ne ovat aina yhteydessä kelloon, ja kellon tuhoutuessa nekin tuhotaan. Laskureita ei ole järkevää siirtää toiseen kelloon, eivätkä ne yksinään ole kovin hyödyllisiä.
+Laitehallinnossa ei ole luomisriippuvuutta (mustaa salmiakkia) Lukijoihin ja Lataajiin. Lukijoita ja lataajia voi lisäillä ja poistaa vapaasti laitehallinnosta. Niitä kaikkia ei luoda laitehallinnon yhteydessä, eivätkä ne kaikki tuhoudu kun laitehallinto tuhotaan. Esimerkkinä tapauksesta jossa on musta salmiakki eli luomisriippuvuus on Kello/YlhäältäRajoitettuLaskuri- tehtävä. Laskurit luodaan kun kello luodaan, ne ovat aina yhteydessä kelloon, ja kellon tuhoutuessa nekin tuhotaan. Laskureita ei ole järkevää siirtää toiseen kelloon, eivätkä ne yksinään ole kovin hyödyllisiä.
 
 Mustasta salmiakista tulee lisää esimerkkejä kurssin aikana, mutta se on aika kinkkinen ja hyvö nyrkkisääntö on jättää se pois jos ei ole täysin varma. 
+
+Oliokaavioihin merkataan vain pysyvät yhteydet. Ei katkoviivoja <<create>>:lle tai <<use>>:lle. Jos johonkin olioon ei mene pysyviä viivoja, se jää "orvoksi".
 
 P.S. Sydänklipsi palautetussa tehtäväpinkassa <3
 
