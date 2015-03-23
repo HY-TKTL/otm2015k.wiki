@@ -17,7 +17,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Mallivastaukset:
     - [Paperille tehtävien mallivastaukset](Viikon 2 mallit)
     - [Sähköpostilla/kyselytunneilla tehtävät tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop.pdf)
-* **[Huomioita toisesta viikosta (kesken)] (Huomioita toisesta viikosta)**
+* **[Huomioita toisesta viikosta] (Huomioita toisesta viikosta)**
 
 ## Laskari 3
 
