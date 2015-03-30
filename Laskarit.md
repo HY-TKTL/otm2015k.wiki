@@ -7,7 +7,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Sähköpostilla palautettavat tehtävät](laskari-1)
 * [JUnit-ohje](Ohje-JUnit%3Ain-k%C3%A4ytt%C3%B6%C3%B6n)
 * [Debuggeriohje](Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n)
-* **[Huomioita ensimmäisestä viikosta] (Huomioita ensimmäisestä viikosta)**
+* [Huomioita ensimmäisestä viikosta] (Huomioita ensimmäisestä viikosta)
 
 ## Laskari 2
 
@@ -17,14 +17,17 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Mallivastaukset:
     - [Paperille tehtävien mallivastaukset](Viikon 2 mallit)
     - [Sähköpostilla/kyselytunneilla tehtävät tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop.pdf)
-* **[Huomioita toisesta viikosta] (Huomioita toisesta viikosta)**
+* [Huomioita toisesta viikosta] (Huomioita toisesta viikosta)
 
 ## Laskari 3
 
 * Tehtävät:
    - [Paperille tehtävät](Viikon-3-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-3-laskareissa-tehtävä-tehtävä)
-
+* Mallivastaukset: 
+   - [Paperilla tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
+   - [Sähköpostilla/Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)  
+* **[Huomioita kolmannesta viikosta] (Huomioita kolmannesta viikosta)**
 ## Laskari 4
 
 * Tehtävät:
