@@ -1,5 +1,5 @@
-    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
-    - [Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)
+   - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
+   - [Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)
    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf)
    - [Etukäteen tehtävien tehtävät 1-6](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli5.pdf)
    - [Etukäteen tehtävien tehtävä 7](Viikon-5-kotitehtävän-7-mallivastaus)
