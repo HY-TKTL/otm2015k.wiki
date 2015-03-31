@@ -9,6 +9,8 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 * [Laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
+* 4. viikon palautukset ovat 10.4. perjantai ja 12.4. sunnuntai. 5. viikkon 17.4. ja 19.4.
+* Tehtävien tarkastuslista [täällä](http://hy-tktl.github.io/otm2015k/list.html)
 * Ensimmäinen luento: ti 09.03 klo 16-17 luokassa B222
 * Kurssin IRC-kanava: #otm @ IRCnet
 
@@ -61,6 +63,8 @@ Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 25% tehtävistä 1p
 
 Esimerkki: Malli Matikainen palauttaa neljät tehtävät sähköpostilla ja kolmet paperilla. Paperilla palautetuista tehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä sähköpostilla palautetuista tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
+
+Tehtävien tarkastuslista [täällä](http://hy-tktl.github.io/otm2015k/list.html)
 
 Kurssikoe alustavasti Pe 8.5. klo 16:00. Tarkista kokeen aika, paikka ja sijainti kurssisivulta viimeistään paria päivää ennen koetta.
 
