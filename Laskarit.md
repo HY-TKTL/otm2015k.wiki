@@ -29,19 +29,19 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Sähköpostilla/Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)  
 * **[Huomioita kolmannesta viikosta] (Huomioita kolmannesta viikosta)**
 ## Laskari 4
-
+* Palautus 10.4. paperitehtäville, 12.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](viikon-4-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-4-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 5
-
+* Palautus 17.4. paperitehtäville, 19.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](viikon-5-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-5-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 6
-
+* Palautus 24.4. paperitehtäville, 26.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](Viikon-6-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-6-laskareissa-tehtävä-tehtävä)
