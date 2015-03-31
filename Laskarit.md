@@ -31,24 +31,24 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 ## Laskari 4
 * Palautus 
-   - 10.4. paperitehtäville, 
-   - 12.4. sähköpostitehtäville 
+   - Perjantai 10.4. paperitehtäville, 
+   - Sunnuntai 12.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](viikon-4-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-4-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 5
 * Palautus 
-   - 17.4. paperitehtäville, 
-   - 19.4. sähköpostitehtäville 
+   - Perjantai 17.4. paperitehtäville, 
+   - Sunnuntai 19.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](viikon-5-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-5-laskareissa-tehtävä-tehtävä)
 
 ## Laskari 6
 * Palautus 
-   - 24.4. paperitehtäville, 
-   - 26.4. sähköpostitehtäville 
+   - Perjantai 24.4. paperitehtäville, 
+   - Sunnuntai 26.4. sähköpostitehtäville 
 * Tehtävät:
    - [Paperille tehtävät](Viikon-6-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-6-laskareissa-tehtävä-tehtävä)
