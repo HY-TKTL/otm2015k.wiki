@@ -9,7 +9,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 * [Laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
-* 4. viikon palautukset ovat 10.4. perjantai ja 12.4. sunnuntai. 5. viikkon 17.4. ja 19.4.
+* 4. viikon palautukset ovat 10.4. perjantaina ja 12.4. sunnuntaina.
 * Tehtävien tarkastuslista [täällä](http://hy-tktl.github.io/otm2015k/list.html)
 * Ensimmäinen luento: ti 09.03 klo 16-17 luokassa B222
 * Kurssin IRC-kanava: #otm @ IRCnet
