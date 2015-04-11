@@ -2,7 +2,7 @@
 
 Ohjelmoinnin perusteiden viikolla [5 tehtävissä 86](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate)  toteutettiin "tyhmä" ```Lyyrakortti``` ja ```Kassapääte```. 
 
-Rahan käsittely ```double```-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
+Rahan käsittely ```double```-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna, ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
 
 Ohjelmointiuransa aloittelevan tuttavasi vastaus seuraavassa:
 
@@ -128,9 +128,9 @@ Huom: NB:n oikeaan reunaan tulee ilmoitus "unpacking central repository". Klikka
 
 Tehdään JUnit-testit ensin Lyyrakortille.
 
-Tee valmiiseen testiluokkaan LyyraKorttiTest* testit jotka testaavat ainakin seuraavia asioita:
+Tee valmiiseen testiluokkaan ```LyyraKorttiTest``` testit jotka testaavat ainakin seuraavia asioita:
 * Luodulla kortilla on konstruktorin parametrina määritelty saldo
-* Tahan lataaminen kasvattaa saldoa oikein
+* Rahan lataaminen kasvattaa saldoa oikein
 * Rahan ottaminen toimii:
     - Saldo vähenee oikein jos rahaa on tarpeeksi
     - Saldo ei muutu jos rahaa ei ole tarpeeksi
@@ -144,7 +144,7 @@ Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaa
 
 Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden.
 
-Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__ tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento ```mvn cobertura:cobertura```.
+Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla hiiren oikeaa nappia ja valitsemalla __custom/cobertura__ tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento ```mvn cobertura:cobertura```.
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/site/cobertura/index.html__ 
 
@@ -154,7 +154,7 @@ Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/inde
 
 Pelkkä koodirivien kattaminen testeillä ei riitä.
 
-On mahdollista kirjoittaa testejä jotka "koskevat" kaikkia koodirivejä mutta eivät testaa oikein mitän järkevää. Pelkän suuren kattavuuden tavoittelun lisäksi on siis tärkeä muistaa testata:
+On mahdollista kirjoittaa testejä jotka "koskevat" kaikkia koodirivejä, mutta eivät testaa oikein mitään järkevää. Pelkän suuren kattavuuden tavoittelun lisäksi on siis tärkeä muistaa testata:
 
 * Normaali toimina
 * Poikkeuksellinen toiminta
@@ -164,7 +164,7 @@ Erityinen huomio kannattaa kiinnittää ns. raja-arvoihin:
 
 * toimiiko kortilla ostaminen jos rahaa on jäljellä täsmälleen lounaan hinnan verran?
 
-Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme hyvyyttä [PIT-työkalun](http://pitest.org/) avulla.
+Yksi tapa testien toimivuuden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme toimivuutta [PIT-työkalun](http://pitest.org/) avulla.
 
 Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksessa on kyse:
 
@@ -193,18 +193,18 @@ Raportista näet mitkä mutantit jäävät henkiin.
 Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
 Tee testiluokka ```KassapaateTest``` ja tee testit jotka testaavat ainakin seuraavia asioita:
-* Luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
+* Luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 100000 (senttiä), lounaita myyty 0)
 * Käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
-    - Jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
+    - Jos maksu on riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla, ja vaihtorahan suuruus on oikea
     - Jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
     - Jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
-* _Suraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
+* _Seuraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
 * Korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
-    - Jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
+    - Jos kortilla on tarpeeksi rahaa, veloitetaan summa kortilta ja palautetaan true
     - Jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
-    - Jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
+    - Jos kortilla ei ole tarpeeksi rahaa, kortin saldo ei muutu, myytyjen lounaiden määrä on muuttumaton ja palautetaan false
     - Kassassa oleva rahamäärä ei muutu kortilla ostettaessa
-* Kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
+* Kortille rahaa ladattaessa kortin saldo muuttuu, ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
 Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
 
