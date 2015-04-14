@@ -27,7 +27,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Mallivastaukset: 
    - [Paperilla tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf)
    - [Sähköpostilla/Paikanpäällä tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf)  
-* **[Huomioita kolmannesta viikosta] (Huomioita kolmannesta viikosta)**
+* [Huomioita kolmannesta viikosta] (Huomioita kolmannesta viikosta)
 
 ## Laskari 4
 * Palautus 
@@ -36,6 +36,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Paperille tehtävät](viikon-4-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-4-laskareissa-tehtävä-tehtävä)
+* **[Huomioita neljännestä viikosta] (Huomioita neljännestä viikosta)**
 
 ## Laskari 5
 * Palautus 
