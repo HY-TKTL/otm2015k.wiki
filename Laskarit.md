@@ -37,7 +37,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Paperille tehtävät](viikon-4-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-4-laskareissa-tehtävä-tehtävä)
 * Mallivastaukset: 
-   - [Paperilla tehtävät]([Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf))
+   - [Paperilla tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf)
 * **[Huomioita neljännestä viikosta] (Huomioita neljännestä viikosta)**
 
 ## Laskari 5
