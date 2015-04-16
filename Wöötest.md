@@ -6,3 +6,5 @@
    - [Paikanpäällä tehtävät](Viikon-5-paikanpäällä-tehtävien-tehtävien-mallivastaukset)
    - [Etukäteen tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf)
    - [Etukäteen tehtävät](Viikon-7-kotiteht%C3%A4v%C3%A4t) 
+   ![Kuva](http://www.cs.helsinki.fi/u/josalmi/otm2014/monopoli.png)
+
