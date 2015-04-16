@@ -87,7 +87,7 @@ Tämän periaatteen soveltaminen on siis yksi keino, jonka avulla saadaan oliot 
 Tehtävät:
 * Toteuttaako viime viikon tehtävä __Maidon elämä__ kaikkia em. periaatteita? Jos ei niin mikä rikkoutuu?
 * Toteuttaako tehtävien 3-5 olio-orientoitu komentotulkki kaikkia em. periaatteita? Jos ei niin mikä rikkoutuu?
-* Etsi ohjelmoinnin perusteiden ja jatkokurssin sekä tämän kurssin materiaaleista (luentomateriaalista ja laskareista ja mallivastauksista) esimerkkejä (ainakin 3 esimerkkiä) jotka rikkovat jonkun ym. periaatteista. Näytä miten korjaisit tilanteen.
+* Etsi ohjelmoinnin perusteiden ja jatkokurssin sekä tämän kurssin materiaaleista (luentomateriaalista ja laskareista ja mallivastauksista) esimerkkejä (ainakin 3 esimerkkiä) jotka rikkovat jonkun ym. periaatteista. Kerro miten korjaisit tilanteen.
 * Minkä takia em. periaatteet ovat tärkeitä? Saako niitä rikkoa? Missä tilanteissa?
 
 ## 7 
@@ -96,3 +96,4 @@ Luentomonisteessa ja monisteessa mainituilla www-sivuilla on lueteltu joitain ko
 
 Etsi omista ohjelmoinnin perusteiden ja ohjelmoinnin jatkokurssin laskarivastauksistasi tai mallivastauksista tai luentomateriaalista ainakin 4 esimerkkiä, joissa esiintyy jotain koodihajuja.
 
+Riittää että listaat mitä koodihajuja löysit. Ei tarvitse kirjoittaa paperille koodiesimerkkejä ellei erityisesti halua.
