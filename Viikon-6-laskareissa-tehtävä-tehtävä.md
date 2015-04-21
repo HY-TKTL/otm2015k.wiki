@@ -1,6 +1,6 @@
 Viimeviikon laskareissa laajensimme monopolin luokkakaavion. Esimerkkivastaus näytti seuraavalta:
 
-MALLIVASTAUS ILMESTYY MYOHEMMIN
+![Kuva](http://www.cs.helsinki.fi/u/josalmi/otm2014/monopoli.png)
 
 Tietokonemonopoli etenee siten, että ensin luodaan pelaaja-oliot sekä lähtöruutuun sijoitettavat pelinappulat jokaista peliin osallistuvaa henkilöä kohti. Tämän jälkeen alkaa varsinainen peli. Peli koostuu pelikierroksista. Yhden kierroksen aikana jokainen pelaaja heittää noppaa, etenee ja tekee kohderuudun edellyttävät ja mahdollistavat toimenpiteet.
 
