@@ -298,4 +298,4 @@ public class Kassapaate {
 }
 ```
 
-Ratkaisu ei ole vieläkään paras mahdillinen. Vika on oikeastaan `Kassapääte`-luokan metodeissa. Jos halutaan uusia myytäviä tuotteita, on kassapäätteelle luotava metodi jokaista tuotetta varten. Tästä ongelmasta päästäisiin eroon muuttamalla kassapäätteen rajapinta sellaiseksi, että ostettavan lounaan/tuotteen tyyppi annetaan parametrina.
+Ratkaisu ei ole vieläkään paras mahdollinen. Vika on oikeastaan `Kassapääte`-luokan metodeissa. Jos halutaan uusia myytäviä tuotteita, on kassapäätteelle luotava metodi jokaista tuotetta varten. Tästä ongelmasta päästäisiin eroon muuttamalla kassapäätteen rajapinta sellaiseksi, että ostettavan lounaan/tuotteen tyyppi annetaan parametrina.
