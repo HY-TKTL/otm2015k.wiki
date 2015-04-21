@@ -7,7 +7,7 @@
 * Polku ei myöskään ole luomisriippuvainen kylistä. Polku jatkaa olemistaan vaikka lohikäärme kävisi polttamassa kylän maan tasalle.
 * ArrayListiin lisääminen ei tarvitse näkyä sekvenssikaaviossa millään lailla. Ja erityisesti lisättävät asiat eivät koskaan ole aktiivisia osia lisäämisessä. Eli lisättävistä asioista ei koskaan lähde nuolta mihinkään, eikä niihin vedetä nuolta.
     * Jos lisäämisen seurauksena tarkistetaan esimerkiksi tavaran paino, sitä varten piirretään nuoli, mutta se ei enää liity lisäämiseen. 
-* Oliokaaviossa oliot voivat jäädä "orvoksi" eli niihin ei mene yhtään viivaa.
+* Oliokaaviossa oliot voivat tosiaan jäädä "orvoksi" eli niihin ei mene yhtään viivaa.
 * Sekvenssikaavioviivoja ei saa oikoa:
 ```
 getPisteet()
