@@ -1,0 +1,3 @@
+   - [Etukäteen tehtävien tehtävät 1-6](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli5.pdf)
+   - [Etukäteen tehtävien tehtävä 7](Viikon-5-kotitehtävän-7-mallivastaus)
+   - [Paikanpäällä tehtävät](Viikon-5-paikanpäällä-tehtävien-tehtävien-mallivastaukset)
