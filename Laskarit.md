@@ -39,7 +39,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Mallivastaukset: 
    - [Paperilla tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf)
    - [Sähköpostilla palautettavat tehtävät](https://github.com/HY-TKTL/otm2015k/wiki/Viikon-4-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaus)
-* **[Huomioita neljännestä viikosta] (Huomioita neljännestä viikosta)**
+* [Huomioita neljännestä viikosta] (Huomioita neljännestä viikosta)
 
 ## Laskari 5
 * Palautus 
@@ -48,7 +48,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Paperille tehtävät](viikon-5-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-5-laskareissa-tehtävä-tehtävä)
-* **[Huomioita viidennestä viikosta] (Huomioita viidennestä viikosta) 
+* **[Huomioita viidennestä viikosta] (Huomioita viidennestä viikosta)**
 
 
 ## Laskari 6
