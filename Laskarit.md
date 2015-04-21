@@ -48,6 +48,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * Tehtävät:
    - [Paperille tehtävät](viikon-5-kotitehtävät) 
    - [Sähköpostilla palautettavat tehtävät](Viikon-5-laskareissa-tehtävä-tehtävä)
+* **[Huomioita viidennestä viikosta] (Huomioita viidennestä viikosta) 
+
 
 ## Laskari 6
 * Palautus 
