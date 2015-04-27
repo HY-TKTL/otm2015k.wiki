@@ -66,7 +66,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Sähköpostilla palautettavat tehtävät](https://github.com/HY-TKTL/otm2015k/wiki/Viikon-6-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaus)
 
 ## Laskari 7
-
+* Palautus
+   - Keskiviikko 6.5. paperitehtävät
+   - Sähköpostitehtäviä/paikan päällä tehtäviä tehtäviä ei ole. Hyvää Vappua!
 * Tehtävät:
    - [Paperille tehtävät](Viikon-7-kotitehtävät) 
-   - Jotain muuta yllättävää, ehkä ei mitään.
