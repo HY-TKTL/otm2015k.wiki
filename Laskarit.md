@@ -63,7 +63,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Sähköpostilla palautettavat tehtävät](Viikon-6-laskareissa-tehtävä-tehtävä)
 * Mallivastaukset: 
    - [Paperilla tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf)
-   - [Sähköpostilla palautettavat tehtävät](https://github.com/HY-TKTL/otm2015k/wiki/Viikon-6-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaus)
+   - [Sähköpostilla palautettavat tehtävät](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/monopoli-sekvenssi.png)
 
 ## Laskari 7
 * Palautus
