@@ -52,7 +52,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - [Paperitehtävät 1-6](http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli5.pdf)
    - [paperitehtävä 7](Viikon-5-kotitehtävän-7-mallivastaus)
    - [Sähköpostitehtävä](Viikon-5-paikanpäällä-tehtävien-tehtävien-mallivastaukset)  
-* **[Huomioita viidennestä viikosta] (Huomioita viidennestä viikosta)**
+* [Huomioita viidennestä viikosta] (Huomioita viidennestä viikosta)
 
 ## Laskari 6
 * Palautus 
