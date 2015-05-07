@@ -73,3 +73,5 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
    - Sähköpostitehtäviä/paikan päällä tehtäviä tehtäviä ei ole. Hyvää Vappua!
 * Tehtävät:
    - [Paperille tehtävät](Viikon-7-kotitehtävät) 
+* Mallivastaukset
+   - [Paperille tehtävät](https://github.com/mluukkai/OTM2012/wiki/Tentin-mallivastaukset)
