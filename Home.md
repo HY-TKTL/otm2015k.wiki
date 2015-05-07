@@ -9,6 +9,7 @@ Käytämme kurssilla syksyn 2013 Ohjelmistotekniikan menetelmät -kurssin materi
 * [Laskarit](wiki/Laskarit)
 
 ## Ajankohtaista
+* **Tentti salissa B123 Exactumissa 8.5. perjantain klo 16 eteenpäin**
 * 6. viikon palautukset ovat 24.4. perjantaina ja 26.4. sunnuntaina.
 * 5. viikon palautukset ovat 17.4. perjantaina ja 19.4. sunnuntaina.
 * 4. viikon palautukset ovat 10.4. perjantaina ja 12.4. sunnuntaina.
