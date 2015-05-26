@@ -7,10 +7,10 @@
 
 ## Pisteytys
 ### TDD:​
-­    * 0.25 p jos ilmaistaan, että testit tehdään kerralla ensin ja koodi sitten. TDD:n sykli ei tule ilmi vastauksesta.
+­* 0.25 p jos ilmaistaan, että testit tehdään kerralla ensin ja koodi sitten. TDD:n sykli ei tule ilmi vastauksesta.
 
 ### Single responsibility- ­periaate
-­    * 0.25 p jos single responsibility­periaatteen mainitaan koskevan vain joko luokkia tai metodeita, eikä yleisesti esim olioita tai komponentteja.
+­* 0.25 p jos single responsibility­periaatteen mainitaan koskevan vain joko luokkia tai metodeita, eikä yleisesti esim olioita tai komponentteja.
 
 ### Vesiputousmalli
 * 0.25 p jos joku ohtu:n 5 vaiheesta unohtuu
