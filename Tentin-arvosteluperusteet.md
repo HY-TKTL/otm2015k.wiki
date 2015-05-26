@@ -8,17 +8,22 @@
 ## Pisteytys
 ### TDD:​
 ­    * 0.25 p jos ilmaistaan, että testit tehdään kerralla ensin ja koodi sitten. TDD:n sykli ei tule ilmi vastauksesta.
+
 ### Single responsibility- ­periaate
 ­    * 0.25 p jos single responsibility­periaatteen mainitaan koskevan vain joko luokkia tai metodeita, eikä yleisesti esim olioita tai komponentteja.
+
 ### Vesiputousmalli
 * 0.25 p jos joku ohtu:n 5 vaiheesta unohtuu
 * 0.5 p jos ohjelmistotuotannon vaiheiden peräkkäisyys ei tule ilmi ­0.5 p jos vaiheista ei kerrota mitään.
+
 ### Vaatimusmäärittely
 ­* 0.25 p ei mainita vaatimusten dokumentointia tai käyttötapausten/user storyjen keräämistä tai tuoda muuten ilmi vaatimusten kirjaamista
 ­* 0.25 p jos sekoitetaan teknisen tason suunnitteluun
 ­* 0.25 p ei mainita asiakasta tai käyttäjää vaatimusten lähteenä
+
 ### Refaktorointi
 ­* 0.25 p jos uusien toiminnallisuuksien lisääminen mielletään osaksi refaktorointia.
+
 ### Kompositio
 ­* 0.25 p jos ilmaistaan kompositiossa olevan osan “koostuvan” toisista osista. Tällöin sekoitetaan koosteeseen.
 * ­0.25 jos komposition “ikuinen” luonne(tuhoutuvat ja syntyvät yhdessä) ei tule ilmi. ­0.25 p jos asia on selitetty sekavasti ja luonnollisen kielen kielioppia laiminlyöden
