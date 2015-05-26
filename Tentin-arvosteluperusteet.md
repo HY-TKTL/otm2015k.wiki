@@ -12,3 +12,19 @@
 * Yleinen epämääräisyys -0.5 pistettä
 
 # Tehtävä 3
+## a-kohta
+* Käyttäjät löydetty +1p
+* Oikeaoppinen kaavio +1p
+* Mielekkäitä käyttötapauksia +1p
+* Yhdistetty oikeisiin käyttäjäiin +1p
+
+## b-kohta 
+* Esiehto, nimi, kulku, käyttäjä riittävät täysiin pisteisiin. Jälkiehto plussaa
+* Epämääräinen tai summittainen kulku -0.25 pistettä
+
+## c-kohta
+* Ei mahdollisuutta useammalle roolille per käyttäjä -1p
+* Ei kytkentärajoitteita -1p
+* Sekoitettu käyttötapausten toiminnallisuutta luokkakaavioon (esim. lista opinnäytteistä tai kaikki käyttäjät luokkina) -0.5 pistettä
+* Ei eroteltu tutkintoa ja opinnäytettä -0.5 pistettä
+* Kanditutkintoon voi liittyä esim tohtorinväitöskirja opinnäytteenä -0.25 p
