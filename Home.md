@@ -60,9 +60,9 @@ Laskareiden jaossa olevasta 12:sta pisteestä puolet tulee paperilla palautettav
 Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 90% tehtävistä 6p  
 * 80% tehtävistä 5p  
-* 70% tehtävistä 4p
-* 60% tehtävistä 3p  
-* 40% tehtävistä 2p    
+* 65% tehtävistä 4p
+* 50% tehtävistä 3p  
+* 35% tehtävistä 2p    
 * 25% tehtävistä 1p
 
 Esimerkki: Malli Matikainen palauttaa neljät tehtävät sähköpostilla ja kolmet paperilla. Paperilla palautetuista tehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä sähköpostilla palautetuista tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
