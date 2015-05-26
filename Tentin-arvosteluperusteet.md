@@ -20,10 +20,11 @@
 
 ## b-kohta 
 * Esiehto, nimi, kulku, käyttäjä riittävät täysiin pisteisiin. Jälkiehto plussaa
-* Epämääräinen tai summittainen kulku -0.25 pistettä
+* Epämääräinen tai summittainen käyttötapauksen kulku -0.25 pistettä
 
 ## c-kohta
 * Ei mahdollisuutta useammalle roolille per käyttäjä -1p
+* Ei kovin näppärä ratkaisu useammalle roolille per käyttäjä -0.5p
 * Ei kytkentärajoitteita -1p
 * Sekoitettu käyttötapausten toiminnallisuutta luokkakaavioon (esim. lista opinnäytteistä tai kaikki käyttäjät luokkina) -0.5 pistettä
 * Ei eroteltu tutkintoa ja opinnäytettä -0.5 pistettä
